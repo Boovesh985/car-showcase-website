@@ -1,8 +1,8 @@
-# 🏎️ Car Showcase Website
+#  Car Showcase Website
 
 A responsive multi-page car showcase website built with **HTML & CSS**, featuring Racing, Sport, Off-Road, and SUV categories with detailed car model pages, video backgrounds, and interactive navigation.
 
-## 📸 Screenshots
+##  Screenshots
 
 ### Homepage
 ![Homepage](screenshots/homepage.png)
@@ -13,7 +13,7 @@ A responsive multi-page car showcase website built with **HTML & CSS**, featurin
 ### Car Detail Page (Bugatti Veyron)
 ![Car Detail](screenshots/car_detail.png)
 
-## 🌟 Features
+##  Features
 
 - **Home Page** — Hero video section with an overview of all car categories
 - **Category Pages** — Racing, Sport, Off-Road, and SUV with background videos and featured models
@@ -22,7 +22,7 @@ A responsive multi-page car showcase website built with **HTML & CSS**, featurin
 - **Video Backgrounds** — Immersive autoplay video banners on category pages
 - **Social Media Footer** — Links to Instagram, Facebook, YouTube, X, LinkedIn, and Discord
 
-## 🚗 Car Models Featured
+##  Car Models Featured
 
 | Category | Models |
 |----------|--------|
@@ -31,13 +31,13 @@ A responsive multi-page car showcase website built with **HTML & CSS**, featurin
 | **Off-Road** | Land Rover Defender, Maserati Levante |
 | **SUV** | Porsche Cayenne, Mercedes-Benz G-Class |
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **HTML5** — Semantic markup and page structure
 - **CSS3** — Custom styling with responsive design
 - **Font Awesome 6.5** — Icons for navigation and social media
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 car-showcase-website/
@@ -67,7 +67,7 @@ car-showcase-website/
 └── README.md
 ```
 
-## 🚀 Getting Started
+##  Getting Started
 
 1. Clone the repository:
    ```bash
@@ -77,6 +77,6 @@ car-showcase-website/
 
 > **Note:** This project uses [Git LFS](https://git-lfs.github.com/) for large video files. Make sure Git LFS is installed before cloning.
 
-## 📄 License
+##  License
 
 This project is licensed under the [MIT License](LICENSE).
