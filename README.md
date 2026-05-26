@@ -2,6 +2,17 @@
 
 A responsive multi-page car showcase website built with **HTML & CSS**, featuring Racing, Sport, Off-Road, and SUV categories with detailed car model pages, video backgrounds, and interactive navigation.
 
+## 📸 Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Racing Category
+![Racing Category](screenshots/racing_category.png)
+
+### Car Detail Page (Bugatti Veyron)
+![Car Detail](screenshots/car_detail.png)
+
 ## 🌟 Features
 
 - **Home Page** — Hero video section with an overview of all car categories
@@ -41,7 +52,7 @@ car-showcase-website/
 ├── nissan_gtr.html              # Nissan GTR detail page
 ├── landrover_defender.html      # Land Rover Defender detail page
 ├── maserati_levante.html        # Maserati Levante detail page
-├── porche_cayenne.html          # Porsche Cayenne detail page
+├── porsche_cayenne.html         # Porsche Cayenne detail page
 ├── mercedesbenz_gclass.html     # Mercedes-Benz G-Class detail page
 ├── css/                         # Stylesheets
 │   ├── home.css
@@ -50,7 +61,10 @@ car-showcase-website/
 │   ├── off-road.css
 │   ├── suv.css
 │   └── [car_model].css          # Individual car page styles
-└── images/                      # Assets (images & videos)
+├── images/                      # Assets (images & videos)
+├── screenshots/                 # Application screenshots
+├── LICENSE                      # MIT License
+└── README.md
 ```
 
 ## 🚀 Getting Started
@@ -65,4 +79,4 @@ car-showcase-website/
 
 ## 📄 License
 
-© 2024 All Rights Reserved.
+This project is licensed under the [MIT License](LICENSE).
